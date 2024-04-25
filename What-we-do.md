@@ -7,4 +7,4 @@ We maintain the NHS App design system and related tools.
 * NHS App frontend
 * NHS App design system Figma library
 * NHS App HTML prototype
-* NHS App Vue component library
+* NHS App Vue library
