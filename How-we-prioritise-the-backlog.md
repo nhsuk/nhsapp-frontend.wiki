@@ -1,3 +1,7 @@
+We have a [design system backlog on GitHub](https://github.com/orgs/nhsuk/projects/8).
+
+We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/choose) for each item in the backlog.
+
 ## Prioritisation framework
 
 | Criteria                                                                                                                                                                                                       | Scoring                                                                                                                                                                |
