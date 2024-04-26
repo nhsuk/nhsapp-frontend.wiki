@@ -2,7 +2,7 @@ We have a [design system backlog on GitHub](https://github.com/orgs/nhsuk/projec
 
 We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/choose) for each item in the backlog.
 
-We then prioritise each item in the backlog using a prioritisation framework.
+We prioritise each item in the backlog using a prioritisation framework.
 
 ## Prioritisation framework
 
