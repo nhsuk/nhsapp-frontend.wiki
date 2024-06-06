@@ -1,9 +1,9 @@
 What tasks we need to do for each component.
 
 We have grouped the components into 3 types:
-- NHS App frontend
-- Native
-- NHS.UK frontend
+- [NHS App frontend](https://github.com/nhsuk/nhsapp-frontend/wiki/Component-checklist#nhs-app-frontend-components)
+- [Native](https://github.com/nhsuk/nhsapp-frontend/wiki/Component-checklist#native-components)
+- [NHS.UK frontend](https://github.com/nhsuk/nhsapp-frontend/wiki/Component-checklist#nhsuk-frontend-components)
 
 ## NHS App frontend components
 
