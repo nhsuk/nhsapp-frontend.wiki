@@ -1,6 +1,4 @@
-## The backlog
-
-We have a [design system backlog on GitHub](https://github.com/orgs/nhsuk/projects/8).
+We have a [design system backlog on GitHub](https://github.com/orgs/nhsuk/projects/8) to help us and other teams track the history and progress of all NHS App design styles, components and patterns.
 
 ## Adding an item to the backlog
 
@@ -9,9 +7,11 @@ We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/c
 - examples of where it us being used
 - related information, for example, a discussion in the [GOV.UK community backlog](https://github.com/alphagov/govuk-design-system-backlog) or [NHS design system community backlog](https://github.com/nhsuk/nhsuk-service-manual-community-backlog)
 
-We assign [labels](https://github.com/nhsuk/nhsapp-frontend/labels) to identify what the item is (style, component or pattern) and also what team is working on it. Then add the item to the [project board](https://github.com/orgs/nhsuk/projects/8).
+We assign [labels](https://github.com/nhsuk/nhsapp-frontend/labels) to identify what the item is (style, component or pattern) and also what team is working on it. 
 
-## Prioritisation framework
+Then we add the item to the [project board](https://github.com/orgs/nhsuk/projects/8) ready to be prioritised.
+
+## Prioritising the backlog
 
 We prioritise each item in the backlog using this prioritisation framework.
 
@@ -23,13 +23,13 @@ We prioritise each item in the backlog using this prioritisation framework.
 | **Technical complexity** <br><br> Evaluate the technical complexity of developing each component. Sometimes, starting with less complex components can help in establishing a foundation and gaining momentum. | <ul>  <li>High complexity: 0-2 points</li> <li>Moderate complexity: 3-6 points</li> <li>Low complexity: 7-10 points</li> </ul>                                         |
 
 
-## Process
+### Process
 * **Evaluate Each Component:** Assign points for each criterion based on the current state and needs.
 * **Total the Scores:** Add up the points for each component.
 * **Rank the Components:** Order the components based on their total score, from highest to lowest.
 * **Review and Adjust:** Periodically review the scoring and ranking to account for changing needs and feedback.
 
-## Tips
+### Tips
 * **Iterative Adjustments:** It's important to revisit and adjust the scoring periodically as needs and contexts change.
 * **Stakeholder Input:** Include input from various stakeholders in the scoring process to ensure a balanced view.
 * **Transparency:** Keep the process transparent so that team members understand why certain components are prioritised.
