@@ -12,7 +12,7 @@ We prioritise each item in the backlog using a prioritisation framework.
 | **Alignment with business goals** <br><br> Align the component development with the organisation's business goals. Components that directly contribute to these goals should be prioritised.                  | <ul> <li>Low alignment: 0-2 points</li> <li>Moderate alignment: 3-6 points</li> <li>High alignment: 7-10 points</li> </ul>                                             |
 | **User needs and feedback** <br><br> Pay attention to the needs and feedback from users and designers. Components that address their immediate pain points or requirements should be given higher priority.    | <ul>  <li>Low demand: 0-2 points</li> <li>Moderate demand: 3-6 points</li> <li>High demand: 7-10 points</li> </ul>                                                     |
 | **Technical complexity** <br><br> Evaluate the technical complexity of developing each component. Sometimes, starting with less complex components can help in establishing a foundation and gaining momentum. | <ul>  <li>High complexity: 0-2 points</li> <li>Moderate complexity: 3-6 points</li> <li>Low complexity: 7-10 points</li> </ul>                                         |
-| **Dependency on other components** <br><br> Understand the dependencies between components. It might be necessary to develop certain foundational components first.                                            | <ul>  <li>Standalone (no dependencies): 0-2 points</li> <li>Some dependencies: 3-6 points</li> <li>Foundational (many components depend on it): 7-10 points</li> </ul> |
+
 
 ## Process
 * **Evaluate Each Component:** Assign points for each criterion based on the current state and needs.
