@@ -9,7 +9,7 @@ We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/c
 
 We assign [labels](https://github.com/nhsuk/nhsapp-frontend/labels) to identify what the item is (style, component or pattern) and also the teams working on it. 
 
-Then we add the item to the [project board](https://github.com/orgs/nhsuk/projects/8) ready to be prioritised.
+We then add the item to the [project board](https://github.com/orgs/nhsuk/projects/8) ready to be prioritised.
 
 ## Prioritising the backlog
 
