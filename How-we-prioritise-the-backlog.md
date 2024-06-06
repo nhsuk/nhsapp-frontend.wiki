@@ -1,10 +1,19 @@
+## The backlog
+
 We have a [design system backlog on GitHub](https://github.com/orgs/nhsuk/projects/8).
 
-We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/choose) for each item in the backlog.
+## Adding an item to the backlog
 
-We prioritise each item in the backlog using a [prioritisation framework](https://github.com/nhsuk/nhsapp-frontend/wiki/How-we-prioritise-the-backlog#prioritisation-framework).
+We [create a GitHub issue](https://github.com/nhsuk/nhsapp-frontend/issues/new/choose) for each item in the backlog, including:
+- a short description
+- examples of where it us being used
+- related information, for example, a discussion in the [GOV.UK community backlog](https://github.com/alphagov/govuk-design-system-backlog) or [NHS design system community backlog](https://github.com/nhsuk/nhsuk-service-manual-community-backlog)
+
+We assign [labels](https://github.com/nhsuk/nhsapp-frontend/labels) to identify what it is (style, component or pattern) and what team is working on it. Then add the item to the [project board](https://github.com/orgs/nhsuk/projects/8).
 
 ## Prioritisation framework
+
+We prioritise each item in the backlog using this prioritisation framework.
 
 | Criteria                                                                                                                                                                                                       | Scoring                                                                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
