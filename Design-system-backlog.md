@@ -13,7 +13,7 @@ We then add the item to the [project board](https://github.com/orgs/nhsuk/projec
 
 ## Prioritising the backlog
 
-We prioritise each item in the backlog using this prioritisation framework.
+We prioritise each item in the backlog on a [spreadsheet](https://docs.google.com/spreadsheets/d/1QPgjNROS-slfSjCvyA7iH04kt-2oPXrEUCCgi8FqdpM/edit?usp=sharing) using this prioritisation framework.
 
 | Criteria                                                                                                                                                                                                       | Scoring                                                                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
