@@ -1,11 +1,11 @@
 What tasks we need to do for each component.
 
 We have grouped the components into 3 types:
-- NHS App
+- NHS App frontend
 - Native
-- NHS.UK
+- NHS.UK frontend
 
-## NHS App components
+## NHS App frontend components
 
 **Design**
 
@@ -42,7 +42,7 @@ We have grouped the components into 3 types:
 * Add design system guidance
 * Review against contribution criteria - usable, consistent, versatile?
 
-## NHS.UK components
+## NHS.UK frontend components
 
 **Design**
 
