@@ -1,3 +1,10 @@
+What tasks we need to do for each component.
+
+We have grouped the components into 3 types:
+- NHS App
+- Native
+- NHS.UK
+
 ## NHS App components
 
 **Design**
